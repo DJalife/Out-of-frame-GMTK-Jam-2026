@@ -24,14 +24,14 @@ GenericPirate - Programming
 # Screenshots
 Here are some screenshots of the game.
 <p>
-<img src="/images/1.png" alt="Main Hall" height=634 width=332 />
+<img src="/images/1.png" alt="Main Hall" height=1269 width=663 />
 </p>
 <p>
-<img src="/images/2.png" alt="Inventory" height=634 width=332 />
+<img src="/images/2.png" alt="Inventory" height=1269 width=663 />
 </p>
 <p>
-<img src="/images/3.png" alt="Dialogue" height=634 width=332 />
+<img src="/images/3.png" alt="Dialogue" height=1269 width=663 />
 </p>
 <p>
-<img src="/images/4.png" alt="Screenshot" height=634 width=332 />
+<img src="/images/4.png" alt="Screenshot" height=1269 width=663 />
 </p>
